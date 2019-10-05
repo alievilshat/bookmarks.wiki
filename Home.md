@@ -1,1 +1,1 @@
-* Revisiting a 90-year-old debate: the advantages of the mean deviation [http://www.leeds.ac.uk/educol/documents/00003759.htm]
+* Revisiting a 90-year-old debate: the advantages of the mean deviation http://www.leeds.ac.uk/educol/documents/00003759.htm
